@@ -1,0 +1,16 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos del sistema
+__pycache__/
+*.pyc
+
+# Configuración local
+.env
+*.sqlite3
+*.db
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
